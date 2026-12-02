@@ -1,0 +1,41 @@
+{
+  "start": "2026-11-29T19:45:51.294922+07:00",
+  "os": "Linux-7.2.15+kali-amd64-x86_64-with-glibc2.43",
+  "os_release": {
+    "NAME": "Kali GNU/Linux",
+    "ID": "kali",
+    "PRETTY_NAME": "Kali GNU/Linux Rolling",
+    "VERSION_ID": "2026.3",
+    "VERSION": "2026.3",
+    "VERSION_CODENAME": "kali-rolling",
+    "ID_LIKE": "debian",
+    "HOME_URL": "https://www.kali.org/",
+    "SUPPORT_URL": "https://forums.kali.org/",
+    "BUG_REPORT_URL": "https://bugs.kali.org/",
+    "ANSI_COLOR": "1;31"
+  },
+  "cpu": "AMD Ryzen 9 8945HS w/ Radeon 780M Graphics",
+  "architecture": "x86_64",
+  "logical_cpu": 4,
+  "ram_bytes": 8290557952,
+  "python": "3.14.10",
+  "openssl": "OpenSSL 3.6.5 29 Sep 2026",
+  "libraries": {
+    "argon2-cffi": "25.1.0",
+    "bcrypt": "5.0.0",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2"
+  },
+  "repetitions": 30,
+  "warmups_per_config": 1,
+  "order": [
+    "A1",
+    "B1",
+    "B2",
+    "P1",
+    "P2"
+  ],
+  "password_length_bytes": 17,
+  "cpu_percent_before": 0.5,
+  "end": "2026-11-29T19:46:35.395522+07:00"
+}
