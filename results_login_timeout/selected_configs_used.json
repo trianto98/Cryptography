@@ -1,0 +1,89 @@
+[
+  {
+    "config": "A100",
+    "algorithm": "Argon2id",
+    "target_ms": 100,
+    "params": {
+      "memory_cost": 65536,
+      "time_cost": 4,
+      "parallelism": 1
+    },
+    "calibration_median_ms": 107.811351
+  },
+  {
+    "config": "B100",
+    "algorithm": "bcrypt",
+    "target_ms": 100,
+    "params": {
+      "cost": 11
+    },
+    "calibration_median_ms": 89.277201
+  },
+  {
+    "config": "P100",
+    "algorithm": "PBKDF2-HMAC-SHA256",
+    "target_ms": 100,
+    "params": {
+      "iterations": 932000
+    },
+    "calibration_median_ms": 99.167964
+  },
+  {
+    "config": "A250",
+    "algorithm": "Argon2id",
+    "target_ms": 250,
+    "params": {
+      "memory_cost": 65536,
+      "time_cost": 9,
+      "parallelism": 1
+    },
+    "calibration_median_ms": 239.779306
+  },
+  {
+    "config": "B250",
+    "algorithm": "bcrypt",
+    "target_ms": 250,
+    "params": {
+      "cost": 12
+    },
+    "calibration_median_ms": 178.241419
+  },
+  {
+    "config": "P250",
+    "algorithm": "PBKDF2-HMAC-SHA256",
+    "target_ms": 250,
+    "params": {
+      "iterations": 2329000
+    },
+    "calibration_median_ms": 244.991597
+  },
+  {
+    "config": "A500",
+    "algorithm": "Argon2id",
+    "target_ms": 500,
+    "params": {
+      "memory_cost": 65536,
+      "time_cost": 18,
+      "parallelism": 1
+    },
+    "calibration_median_ms": 479.043948
+  },
+  {
+    "config": "B500",
+    "algorithm": "bcrypt",
+    "target_ms": 500,
+    "params": {
+      "cost": 13
+    },
+    "calibration_median_ms": 355.17188
+  },
+  {
+    "config": "P500",
+    "algorithm": "PBKDF2-HMAC-SHA256",
+    "target_ms": 500,
+    "params": {
+      "iterations": 4658000
+    },
+    "calibration_median_ms": 504.028849
+  }
+]

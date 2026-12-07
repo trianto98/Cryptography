@@ -1,0 +1,1 @@
+config,algorithm,parameter,scenario,description,repetition,password_ascii,password_length_bytes,salt_generation_included,status,salt_generation_ms,hash_core_ms,hash_ms,verify_correct_ms,verify_wrong_ms,encoded_length,correct_accepted,wrong_rejected,salt,encoded_hash,error_type,error_message,sequence

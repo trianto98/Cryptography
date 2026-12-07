@@ -1,0 +1,58 @@
+{
+  "experiment": "Security parameter calibration",
+  "start": "2026-12-07T10:19:59.956152+07:00",
+  "os": "Linux-7.2.15+kali-amd64-x86_64-with-glibc2.43",
+  "cpu": "AMD Ryzen 9 8945HS w/ Radeon 780M Graphics",
+  "architecture": "x86_64",
+  "logical_cpu": 4,
+  "ram_bytes": 8290549760,
+  "python": "3.14.10",
+  "openssl": "OpenSSL 3.6.5 29 Sep 2026",
+  "libraries": {
+    "argon2-cffi": "25.1.0",
+    "bcrypt": "5.0.0",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2"
+  },
+  "targets_ms": [
+    100,
+    250,
+    500
+  ],
+  "repetitions": 30,
+  "calibration_repeats": 5,
+  "resource_repeats": 5,
+  "tolerance_percent": 15,
+  "argon_memory_options_kib": [
+    19456,
+    32768,
+    65536
+  ],
+  "argon_time_cost_range": [
+    2,
+    40
+  ],
+  "bcrypt_cost_range": [
+    10,
+    15
+  ],
+  "pbkdf2_iteration_range": [
+    600000,
+    20000000
+  ],
+  "password_length_bytes": 17,
+  "execution_order": "Randomized blocks",
+  "random_seed": 2026,
+  "resource_method": "Fresh subprocess per verification; Linux ru_maxrss and process CPU time",
+  "cpu_percent_before": 0.7,
+  "end": "2026-12-07T10:24:51.312069+07:00",
+  "configurations": 9,
+  "calibration_samples": 145,
+  "calibration_candidates": 29,
+  "benchmark_samples": 270,
+  "valid_samples": 270,
+  "validation_failures": 0,
+  "resource_samples": 45,
+  "within_tolerance": 7,
+  "outside_tolerance": 2
+}

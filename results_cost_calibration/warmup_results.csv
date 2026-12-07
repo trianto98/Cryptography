@@ -1,0 +1,10 @@
+config,algorithm,target_ms,parameters,repetition,hash_ms,verify_correct_ms,verify_wrong_ms,correct_accepted,wrong_rejected,encoded_length,encoded_hash,status
+B500,bcrypt,500,"{""cost"":13}",0,361.640395,351.463034,352.908767,True,True,60,$2b$13$L7rhYmrKNDLkPm5voI16JOImamUfHXKj97vn/qF.PfwCprFtVTC0.,OK
+A250,Argon2id,250,"{""memory_cost"":65536,""parallelism"":1,""time_cost"":9}",0,242.111674,245.446309,240.766574,True,True,97,"$argon2id$v=19$m=65536,t=9,p=1$LVZbXwjapAmcCkrA2/sagg$LKDxdooD1mqVTNHY2+AJ4+1wvA31nwxA0tEkRwNT4J8",OK
+P100,PBKDF2-HMAC-SHA256,100,"{""iterations"":932000}",0,99.980912,100.25619,98.282487,True,True,90,pbkdf2-sha256$932000$GBHqV7TssMuW7hGIddcMsA==$MX/6FUNSZLiL608xkECOC+Q6zv245Xba4b+l/mNxRqk=,OK
+P500,PBKDF2-HMAC-SHA256,500,"{""iterations"":4658000}",0,491.127405,494.032494,491.177875,True,True,91,pbkdf2-sha256$4658000$6wu5AAse+CxOJrMmB1h2LA==$ZHT+WGmatOezNdKx3mRso7rtDdvF3B4Miwlnv9gp5bE=,OK
+A100,Argon2id,100,"{""memory_cost"":65536,""parallelism"":1,""time_cost"":4}",0,108.595176,108.849625,108.487159,True,True,97,"$argon2id$v=19$m=65536,t=4,p=1$BGs9cMSddMnGN8vWeUSfkQ$UcxH7OwBsmbcMor1njYE4yZ5q1bBGMV03BORg6reQj4",OK
+A500,Argon2id,500,"{""memory_cost"":65536,""parallelism"":1,""time_cost"":18}",0,482.246358,480.393514,490.927049,True,True,98,"$argon2id$v=19$m=65536,t=18,p=1$SUHK9BTruVwdoMsmMxDkAQ$dbf6PkKU89WoBqe3DlsPi1TKwnwS1S+Y/7BgvUxOyGQ",OK
+B250,bcrypt,250,"{""cost"":12}",0,175.426457,178.421493,178.047159,True,True,60,$2b$12$UAhFT6rlXNlnRuXUhZZx1O2.Ximn/BYuAR5n.CVnGsDkW21BHLeXS,OK
+P250,PBKDF2-HMAC-SHA256,250,"{""iterations"":2329000}",0,252.68253,248.077398,243.157259,True,True,91,pbkdf2-sha256$2329000$XXTX8JlYmXrGApJ+lO70+w==$eVRArTwVa8MLoMQO4kh27O/9FWl5xssMMjAYv2m4iV0=,OK
+B100,bcrypt,100,"{""cost"":11}",0,88.236697,89.150114,89.339173,True,True,60,$2b$11$5AhGHLNSvpd4AGnOWJxfKerqb568l.q0FA2NG2WlPu0/.RkOoCwTS,OK
